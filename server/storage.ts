@@ -13,8 +13,8 @@ export class MemStorage implements IStorage {
     // Add one mock video just in case the frontend tries to load it
     this.videos.set(1, {
       id: 1,
-      title: "Cinematic Noir Night",
-      description: "A gorgeous, cinematic noir-style night showcase.",
+      title: "MG GANG HOOD",
+      description: "A cinematic showcase of the MG Gang Hood inspired by GTA V.",
       url: "/mock-url",
       featured: true,
       createdAt: new Date(),

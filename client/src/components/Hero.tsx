@@ -41,11 +41,11 @@ export function Hero() {
           </div>
           
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6 text-silver">
-            Midnight<br />Rendezvous
+            MG GANG<br />HOOD
           </h1>
           
           <p className="text-lg md:text-xl text-white/70 leading-relaxed mb-10 max-w-2xl font-light">
-            A gripping tale of shadows and secrets set against the neon-lit backdrop of a city that never sleeps. When the past catches up, the only way out is through the darkness.
+            A cinematic showcase of the MG Gang Hood, bringing the gritty atmosphere of Los Santos to life with high-end visuals and noir-style storytelling.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4">
