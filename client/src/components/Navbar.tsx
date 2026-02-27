@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 import { Search, Menu, Film } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { AudioPlayer } from "./AudioPlayer";
 
 export function Navbar() {
   const { scrollY } = useScroll();
@@ -44,6 +45,7 @@ export function Navbar() {
         </nav>
 
         <div className="flex items-center gap-6">
+          <AudioPlayer />
           <button className="text-white/70 hover:text-white transition-colors">
             <Search className="w-5 h-5" />
           </button>
