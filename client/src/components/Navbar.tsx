@@ -28,7 +28,7 @@ export function Navbar() {
         <Link href="/" className="group flex items-center gap-3">
           <Film className="w-6 h-6 text-white opacity-80 group-hover:opacity-100 transition-opacity" />
           <span className="font-display text-2xl font-semibold tracking-widest text-silver uppercase">
-            MG GANG
+            MARABUNTA GRANDE
           </span>
         </Link>
 
