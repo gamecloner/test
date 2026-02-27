@@ -45,7 +45,7 @@ export function Hero() {
           </h1>
           
           <p className="text-lg md:text-xl text-white/70 leading-relaxed mb-10 max-w-2xl font-light">
-            A cinematic showcase of the Marabunta Grande territory, bringing the gritty atmosphere of Los Santos to life with high-end visuals and noir-style storytelling.
+            Founded on strength and reinforced by loyalty, Marabunta Grande stands as one of the most organized forces in Los Santos. Territory is not claimed by noise it is secured through discipline, respect, and execution.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4">
